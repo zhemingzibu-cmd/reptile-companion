@@ -1,0 +1,26 @@
+[theme]
+base = "light"
+primaryColor = "#437561"
+backgroundColor = "#FCFAF5"
+secondaryBackgroundColor = "#F0EEE5"
+textColor = "#293C33"
+borderColor = "#DDDCCF"
+baseRadius = "large"
+showWidgetBorder = true
+showSidebarBorder = true
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#EBF0E7"
+secondaryBackgroundColor = "#FCFAF5"
+
+[server]
+address = "127.0.0.1"
+port = 8514
+maxUploadSize = 15
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
