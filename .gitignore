@@ -1,0 +1,19 @@
+# Local environment and runtime files
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+data/
+exports/
+logs/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.sqlite3
+*.sqlite3-*
+*.db
+*.zip
+*.rar
+.DS_Store
+Thumbs.db
